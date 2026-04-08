@@ -14,7 +14,7 @@
 
 ## 👩‍💼 About Me
 
-I'm a passionate **Data Analyst** with a Bachelor's degree and a strong foundation in transforming complex datasets into clear, actionable insights. I specialize in statistical analysis, data modeling, and building compelling visualizations that help organizations make smarter, data-driven decisions.
+I'm a passionate **Data Analyst** with a Master of Science (M.S.) in Data Analytics and a strong foundation in transforming complex datasets into clear, actionable insights. I specialize in statistical analysis, data modeling, and building compelling visualizations that help organizations make smarter, data-driven decisions.
 
 - 🔍 I love digging deep into data to uncover hidden patterns and trends
 - 📊 Experienced in end-to-end data workflows — from raw data to polished dashboards
